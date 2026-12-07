@@ -13,10 +13,10 @@ function Header() {
             </nav>
 
             <nav aria-label="Secondary Navigation">
-                <a href="https://aiden-orr.github.io/itis3135/hobby/index.html">
+                <a href="../itis3135/hobby/index.html">
                     Hobby
                 </a>{" | "}
-                <a href="https://aiden-orr.github.io/itis3135/anabolicorangutan/">
+                <a href="../itis3135/anabolicorangutan/">
                     Anabolic Orangutan Fitness Co.
                 </a>
             </nav>
