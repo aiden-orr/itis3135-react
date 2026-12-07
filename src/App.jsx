@@ -9,7 +9,6 @@ import Introduction from "./pages/Introduction";
 import Contract from "./pages/Contract";
 import About from "./pages/About";
 
-import "./styles/default.css";
 
 function App() {
     const location = useLocation();
