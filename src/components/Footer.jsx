@@ -1,0 +1,33 @@
+function Footer() {
+    return (
+        <footer>
+            <nav>
+                <a href="https://webpages.charlotte.edu/aorr14/">CLT Web</a>{" | "}
+                <a href="https://aiden-orr.github.io/">GitHub.io</a>{" | "}
+                <a href="https://github.com/aiden-orr">GitHub</a>{" | "}
+                <a href="https://www.freecodecamp.org/aiden_orruncc">freeCodeCamp</a>{" | "}
+                <a href="https://www.codecademy.com/profiles/course0282970004">Codecademy</a>{" | "}
+                <a href="https://www.linkedin.com/in/aiden-orr-5bb413252/?isSelfProfile=true">LinkedIn</a>
+            </nav>
+
+            <p>
+                Designed by{" "}
+                <a href="https://aiden-orr.github.io/aidenorrdesignco.com/">
+                    Aiden Orr Design Co.
+                </a>{" "}
+                &copy;2026
+            </p>
+
+            <p>
+                Certified in{" "}
+                <a href="https://www.freecodecamp.org/certification/aiden_orruncc/responsive-web-design-v9">
+                    Responsive Web Design
+                </a>
+            </p>
+
+            <p><em>Strong code, stronger results.</em></p>
+        </footer>
+    );
+}
+
+export default Footer;
